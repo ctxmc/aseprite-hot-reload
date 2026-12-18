@@ -1,0 +1,16 @@
+{
+  "name": "aseprite-hot-reload",
+  "displayName": "Hot Reload",
+  "description": "Reload open .aseprite files when they change on disk, in place and as a single undoable action.",
+  "version": "0.1.0",
+  "author": { "name": "aseprite-mcp" },
+  "contributors": [],
+  "publisher": "aseprite-mcp",
+  "license": "MIT",
+  "categories": [ "Scripts" ],
+  "contributes": {
+    "scripts": [
+      { "path": "./hot_reload.lua" }
+    ]
+  }
+}
